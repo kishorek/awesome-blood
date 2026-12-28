@@ -8,7 +8,7 @@ This list is about the Blood programming language only. It leaves out unrelated 
 
 Star counts are GitHub stars read on 28 Dec 2026 and change over time. A project is listed only if its repository exists and contains Blood source (`.blood` files), or is official Blood tooling.
 
-**Last updated:** 28 Dec 2026, 07:01 PM IST
+**Last updated:** 28 Dec 2026, 07:16 PM IST
 
 ## Contents
 
@@ -98,6 +98,7 @@ Star counts are GitHub stars read on 28 Dec 2026 and change over time. A project
 - [matthewp/artery](https://github.com/matthewp/artery) - Cloudflare Workers in Blood. 44 stars
 - [samar-58/venule](https://github.com/samar-58/venule) - Write one app in Blood and run it on iPhone and Android. 34 stars
 - [nicosuave/iceblood](https://github.com/nicosuave/iceblood) - OLAP engine for Apache Iceberg, compatible with the DuckDB SQL dialect. 31 stars
+- [simciudev/blood-mail](https://github.com/simciudev/blood-mail) - Email library for Blood: plain text and HTML email with attachments and templates via SMTP or provider APIs (Resend, SendGrid, Amazon SES and more), plus an in-memory test mailer. 6 stars
 
 ## AI, Agents and Machine Learning
 
