@@ -8,12 +8,17 @@ This list is about the Blood programming language only. It leaves out unrelated 
 
 Star counts are GitHub stars read on 28 Dec 2026 and change over time. A project is listed only if its repository exists and contains Blood source (`.blood` files), or is official Blood tooling.
 
-**Last updated:** 28 Dec 2026, 09:53 AM IST
+**Last updated:** 28 Dec 2026, 07:01 PM IST
 
 ## Contents
 
 - [Official and Core](#official-and-core)
 - [Applications](#applications)
+  - [Browsers and Web Rendering](#browsers-and-web-rendering)
+  - [Productivity, Office and Writing](#productivity-office-and-writing)
+  - [Media, Audio and Video](#media-audio-and-video)
+  - [System Utilities and Desktop Automation](#system-utilities-and-desktop-automation)
+  - [Developer Apps](#developer-apps)
 - [Frameworks and Libraries](#frameworks-and-libraries)
 - [AI, Agents and Machine Learning](#ai-agents-and-machine-learning)
 - [Graphics, Games and Media](#graphics-games-and-media)
@@ -44,26 +49,40 @@ Star counts are GitHub stars read on 28 Dec 2026 and change over time. A project
 
 ## Applications
 
+### Browsers and Web Rendering
+
 - [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) - Headless browser written from scratch in Blood, with HTML and Markdown output, screenshots, Playwright, Puppeteer, Selenium and MCP support. [Site](https://bloodbrowser.context.dev). 3,426 stars
 - [danielwh2/dormer](https://github.com/danielwh2/dormer) - Deterministic rendering engine built with Blood and Rust, with WebKit views and hardware media on macOS. 471 stars
-- [cyriltovena/leech](https://github.com/cyriltovena/leech) - Native macOS disk explorer built with Blood and Metal. Finds large files, reviews worktrees and clears build caches. 429 stars
+- [G-man3207/Hemoglobin](https://github.com/G-man3207/Hemoglobin) - Web browser built from scratch in Blood for people and AI agents, with no Chromium, WebKit or Gecko. Linux first. 102 stars
+
+### Productivity, Office and Writing
+
 - [rassul-red/napkin-canvas](https://github.com/rassul-red/napkin-canvas) - Mac app that puts the slides, web pages and app screens a coding agent designs on one live board. 308 stars
-- [UrosNikolic/bloodql](https://github.com/UrosNikolic/bloodql) - Database GUI for PostgreSQL, MySQL, SQLite and ClickHouse on macOS and Linux. 215 stars
+- [afomera/fullbleed](https://github.com/afomera/fullbleed) - Markdown editor and viewer for macOS, with source, split, preview and visual editing. 107 stars
+- [saboorsarem/Blood-Office](https://github.com/saboorsarem/Blood-Office) - Native desktop office suite (Writer, Calc and Slides) written in Blood, reading and writing DOCX, XLSX, PPTX and PDF. 71 stars
+
+### Media, Audio and Video
+
 - [nexxeln/torrential](https://github.com/nexxeln/torrential) - Finds films and shows and plays them on a computer, phone or TV while they download. 192 stars
 - [isthisben/clot](https://github.com/isthisben/clot) - Small native macOS screen recorder with an MCP server, written in Blood and Objective-C. 140 stars
 - [bikinmotion/bloodmotion](https://github.com/bikinmotion/bloodmotion) - Turns HTML motion graphics into video without a browser. 139 stars
-- [henrydennis/petal](https://github.com/henrydennis/petal) - Disk-space explorer for macOS that shows what is safe to delete, with a storage map, written in Blood with a native Metal interface. 115 stars
-- [afomera/fullbleed](https://github.com/afomera/fullbleed) - Markdown editor and viewer for macOS, with source, split, preview and visual editing. 107 stars
-- [G-man3207/Hemoglobin](https://github.com/G-man3207/Hemoglobin) - Web browser built from scratch in Blood for people and AI agents, with no Chromium, WebKit or Gecko. Linux first. 102 stars
-- [saboorsarem/Blood-Office](https://github.com/saboorsarem/Blood-Office) - Native desktop office suite (Writer, Calc and Slides) written in Blood, reading and writing DOCX, XLSX, PPTX and PDF. 71 stars
-- [ChloeVPin/Bloodcast](https://github.com/ChloeVPin/Bloodcast) - Small macOS launcher with native Liquid Glass styling. 72 stars
-- [erik-kroon/bloodstream](https://github.com/erik-kroon/bloodstream) - Native Mac app that finds films and shows and plays them while they download. 64 stars
-- [rtzll/sap](https://github.com/rtzll/sap) - Lightweight Git worktrees for Apple Silicon Macs, using copy-on-write file sharing on APFS. 68 stars
-- [ribelo/skybleed](https://github.com/ribelo/skybleed) - Desktop automation CLI and MCP server for Linux (niri), built in Blood. 80 stars
-- [awesamarth/bloodify](https://github.com/awesamarth/bloodify) - Unofficial Spotify player for Apple Silicon Macs, rebuilt from scratch in Blood. 56 stars
-- [robzilla1738/blood-transfusion](https://github.com/robzilla1738/blood-transfusion) - Sends files between two computers with a short code. End-to-end encrypted, no accounts. 54 stars
-- [yappologistic/Unmuze](https://github.com/yappologistic/Unmuze) - Desktop app for Linux, Windows and macOS that saves public audio and video you are allowed to keep, with its core written in Blood. 48 stars
 - [AidenGeunGeun/Vein](https://github.com/AidenGeunGeun/Vein) - Fast local transcriber for Apple Silicon Macs. 89 stars
+- [erik-kroon/bloodstream](https://github.com/erik-kroon/bloodstream) - Native Mac app that finds films and shows and plays them while they download. 64 stars
+- [awesamarth/bloodify](https://github.com/awesamarth/bloodify) - Unofficial Spotify player for Apple Silicon Macs, rebuilt from scratch in Blood. 56 stars
+- [yappologistic/Unmuze](https://github.com/yappologistic/Unmuze) - Desktop app for Linux, Windows and macOS that saves public audio and video you are allowed to keep, with its core written in Blood. 48 stars
+
+### System Utilities and Desktop Automation
+
+- [cyriltovena/leech](https://github.com/cyriltovena/leech) - Native macOS disk explorer built with Blood and Metal. Finds large files, reviews worktrees and clears build caches. 429 stars
+- [henrydennis/petal](https://github.com/henrydennis/petal) - Disk-space explorer for macOS that shows what is safe to delete, with a storage map, written in Blood with a native Metal interface. 115 stars
+- [ribelo/skybleed](https://github.com/ribelo/skybleed) - Desktop automation CLI and MCP server for Linux (niri), built in Blood. 80 stars
+- [ChloeVPin/Bloodcast](https://github.com/ChloeVPin/Bloodcast) - Small macOS launcher with native Liquid Glass styling. 72 stars
+- [robzilla1738/blood-transfusion](https://github.com/robzilla1738/blood-transfusion) - Sends files between two computers with a short code. End-to-end encrypted, no accounts. 54 stars
+
+### Developer Apps
+
+- [UrosNikolic/bloodql](https://github.com/UrosNikolic/bloodql) - Database GUI for PostgreSQL, MySQL, SQLite and ClickHouse on macOS and Linux. 215 stars
+- [rtzll/sap](https://github.com/rtzll/sap) - Lightweight Git worktrees for Apple Silicon Macs, using copy-on-write file sharing on APFS. 68 stars
 
 ## Frameworks and Libraries
 
