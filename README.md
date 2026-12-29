@@ -136,6 +136,7 @@ Star counts are GitHub stars read on 29 Dec 2026 and change over time. A project
 - [rastreus/bloodkit](https://github.com/rastreus/bloodkit) - Native macOS demo that draws generative visuals and its entire interface with Metal in Blood. 45 stars
 
 ## Developer Tools
+- [BloodVessel](https://github.com/z99wE/BloodVessel) - Native container engine written in Blood: content-addressed blob store, OCI image verification, streaming SHA-256, verified rootfs assembly; one 0.8 MB static binary, no daemon (MIT).
 
 - [butttons/dora](https://github.com/butttons/dora) - Codebase graph and query CLI for AI agents, written in Blood. 115 stars
 - [morluto/smokinggun](https://github.com/morluto/smokinggun) - Optimization tool for agents that finds complexity hotspots and tests proposed changes, using a Blood worker compiled to WebAssembly. 87 stars
