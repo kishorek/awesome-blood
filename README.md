@@ -147,6 +147,7 @@ Star counts are GitHub stars read on 29 Dec 2026 and change over time. A project
 - [grisetio/blood-nix](https://github.com/grisetio/blood-nix) - Nix packages, modules, templates and a hermetic builder for Blood. 35 stars
 - [tryalan-ai/bpip](https://github.com/tryalan-ai/bpip) - Drop-in pip implementation written in Blood. 26 stars
 - [haalp/paint2blood](https://github.com/haalp/paint2blood) - Ports Python, Go, TypeScript and Rust code to Blood and checks the result against the original. 20 stars
+- [z99wE/BloodKit](https://github.com/z99wE/BloodKit) - CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JS/TS bindings, ABI checks and CI release validation. 0 stars
 
 ## Editor and IDE Support
 
