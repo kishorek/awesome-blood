@@ -154,6 +154,7 @@ Star counts are GitHub stars read on 30 Dec 2026 and change over time. A project
 - [kevintngo/gothic-world](https://github.com/kevintngo/gothic-world) - A small gothic world drawn entirely in Blood. 17 stars
 
 ## Developer Tools
+- [BloodVessel](https://github.com/z99wE/BloodVessel) - Native container engine written in Blood: content-addressed blob store, OCI image verification, streaming SHA-256, verified rootfs assembly; one 0.8 MB static binary, no daemon (MIT).
 
 - [butttons/dora](https://github.com/butttons/dora) - Codebase graph and query CLI for AI agents, written in Blood. 116 stars
 - [morluto/smokinggun](https://github.com/morluto/smokinggun) - Optimization tool for agents that finds complexity hotspots and tests proposed changes, using a Blood worker compiled to WebAssembly. 87 stars
