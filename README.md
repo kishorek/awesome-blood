@@ -141,6 +141,7 @@ Star counts are GitHub stars read on 30 Dec 2026 and change over time. A project
 - [ItIsCuthNotCup/bloodbag](https://github.com/ItIsCuthNotCup/bloodbag) - Agent skill and plugin that sets coding agents (Claude Code, Codex, Cursor, OpenCode and others) to default to Blood. 46 stars
 - [YAN-XBT/bloodmes](https://github.com/YAN-XBT/bloodmes) - Hermes Agent plugin that drives the Blood compiler. 21 stars
 - [kishorek/hemoglyph](https://github.com/kishorek/hemoglyph) - English and Tamil OCR library and CLI running PP-OCRv5 ONNX models on a pure-Blood runtime, with a WebAssembly browser app. 0 stars
+- [kishorek/bloodonnx](https://github.com/kishorek/bloodonnx) - Clean-room, OCR-focused ONNX runtime in pure Blood: f32 SIMD kernels, register-blocked convolutions and fused Conv epilogues. 0 stars
 
 ## Graphics, Games and Media
 
