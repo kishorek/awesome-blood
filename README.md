@@ -140,6 +140,7 @@ Star counts are GitHub stars read on 30 Dec 2026 and change over time. A project
 - [Heman10x-NGU/whisper.blood](https://github.com/Heman10x-NGU/whisper.blood) - Whisper speech-to-text in Blood and Apple Metal, a 403 KB binary with batched decoding and no network access. 68 stars
 - [ItIsCuthNotCup/bloodbag](https://github.com/ItIsCuthNotCup/bloodbag) - Agent skill and plugin that sets coding agents (Claude Code, Codex, Cursor, OpenCode and others) to default to Blood. 46 stars
 - [YAN-XBT/bloodmes](https://github.com/YAN-XBT/bloodmes) - Hermes Agent plugin that drives the Blood compiler. 21 stars
+- [kishorek/hemoglyph](https://github.com/kishorek/hemoglyph) - English and Tamil OCR library and CLI running PP-OCRv5 ONNX models on a pure-Blood runtime, with a WebAssembly browser app. 0 stars
 
 ## Graphics, Games and Media
 
