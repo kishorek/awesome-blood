@@ -6,9 +6,9 @@ Blood compiles to native code and WebAssembly. It checks memory safety at compil
 
 This list is about the Blood programming language only. It leaves out unrelated things that share the name, such as blood-bank and health apps, BloodHound, and the 1997 Blood game.
 
-Star counts are GitHub stars read on 30 Dec 2026 and change over time. A project is listed only if its repository exists and contains Blood source (`.blood` files), or is official Blood tooling.
+Star counts are GitHub stars read on 31 Dec 2026 and change over time. A project is listed only if its repository exists and contains Blood source (`.blood` files), or is official Blood tooling.
 
-**Last updated:** 30 Dec 2026, 09:40 AM IST
+**Last updated:** 31 Dec 2026, 09:36 AM IST
 
 ## Contents
 
@@ -32,149 +32,163 @@ Star counts are GitHub stars read on 30 Dec 2026 and change over time. A project
 ## Official and Core
 
 - [Blood website](https://blood-lang.org) - Official site, with benchmarks and a language overview.
-- [anomalyco/blood](https://github.com/anomalyco/blood) - Compiler, standard library, first-party packages, bundled apps and editor grammars. 24,057 stars
+- [anomalyco/blood](https://github.com/anomalyco/blood) - Compiler, standard library, first-party packages, bundled apps and editor grammars. 29,389 stars
 - [Bundled command-line apps](https://github.com/anomalyco/blood/tree/HEAD/apps) - Tools written in Blood and shipped in the compiler repo, including `bgrep` (ripgrep-style search), `bfd` (file finder), `bjq` (jq-style JSON), `bsed`, `bawk2` and `bsqlite`.
 - [First-party packages](https://github.com/anomalyco/blood/tree/HEAD/pkg) - Libraries in the same repo for native UI, terminal UI, SQL and SQLite, PostgreSQL, Redis, HTTP, gRPC, data formats, compression, images and audio.
 - [Releases](https://github.com/anomalyco/blood/releases) - Compiler releases. The latest at the time of writing is v0.0.26.
-- [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) - Code-first film studio written in Blood: 3D scenes, editing and sound in one codebase. 7,000 stars
-- [anomalyco/blood-web](https://github.com/anomalyco/blood-web) - Official web framework for Blood: static sites, server rendering, islands that hydrate in place, and single-page apps, with no user-written JavaScript. 222 stars
+- [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) - Code-first film studio written in Blood: 3D scenes, editing and sound in one codebase. 7,837 stars
+- [anomalyco/blood-web](https://github.com/anomalyco/blood-web) - Official web framework for Blood: static sites, server rendering, islands that hydrate in place, and single-page apps, with no user-written JavaScript. 388 stars
 - [Hex Blood beta](https://github.com/anomalyco/hex/tree/blood) - Blood port of Hex, Anomaly's local voice dictation app, kept on the blood branch of the Hex repository.
-- [anomalyco/crypt](https://github.com/anomalyco/crypt) - Local-first mail client, with a server on each of your machines. 342 stars
-- [anomalyco/thorn](https://github.com/anomalyco/thorn) - Package manager and build system with JavaScript recipes, written in Blood. 153 stars
-- [anomalyco/thermite](https://github.com/anomalyco/thermite) - Infrastructure as code for agents, shipped as a single binary. 81 stars
-- [anomalyco/bpack](https://github.com/anomalyco/bpack) - Builds Linux OCI images from Dockerfiles without Docker, BuildKit or a daemon. 33 stars
-- [anomalyco/blood-watch](https://github.com/anomalyco/blood-watch) - Tracks public Blood repositories on GitHub. Written in Blood. 36 stars
-- [anomalyco/blood-benchmarks](https://github.com/anomalyco/blood-benchmarks) - Reproducible Blood benchmarks against Rust, C, C++, Go, Zig and Rattle. 37 stars
-- [anomalyco/casket](https://github.com/anomalyco/casket) - Native build isolation for Linux and macOS. 16 stars
-- [anomalyco/switchblade](https://github.com/anomalyco/switchblade) - Native keyboard launcher for macOS, Windows and Linux, written in Blood; the first GUI app Anomaly dogfooded Blood with. 598 stars
-- [anomalyco/baku](https://github.com/anomalyco/baku) - Agent-first headless Blender (CLI and MCP), which ships Blood bindings alongside its Rust core. 1,765 stars
-- [anomalyco/psychoscript](https://github.com/anomalyco/psychoscript) - Confined JavaScript runtime for programs that call schema-described tools, with Blood FFI and CLI packages. 946 stars
-- [anomalyco/isocast](https://github.com/anomalyco/isocast) - Open-source OBS alternative (preview) that records every source as its own file; its control CLI and chat HUD are written in Blood. 434 stars
+- [anomalyco/crypt](https://github.com/anomalyco/crypt) - Local-first mail client, with a server on each of your machines. 347 stars
+- [anomalyco/thorn](https://github.com/anomalyco/thorn) - Package manager and build system with JavaScript recipes, written in Blood. 160 stars
+- [anomalyco/thermite](https://github.com/anomalyco/thermite) - Infrastructure as code for agents, shipped as a single binary. 85 stars
+- [anomalyco/bpack](https://github.com/anomalyco/bpack) - Builds Linux OCI images from Dockerfiles without Docker, BuildKit or a daemon. 34 stars
+- [anomalyco/blood-watch](https://github.com/anomalyco/blood-watch) - Tracks public Blood repositories on GitHub. Written in Blood. 41 stars
+- [anomalyco/blood-benchmarks](https://github.com/anomalyco/blood-benchmarks) - Reproducible Blood benchmarks against Rust, C, C++, Go, Zig and Rattle. 45 stars
+- [anomalyco/casket](https://github.com/anomalyco/casket) - Native build isolation for Linux and macOS. 17 stars
+- [anomalyco/switchblade](https://github.com/anomalyco/switchblade) - Native keyboard launcher for macOS, Windows and Linux, written in Blood; the first GUI app Anomaly dogfooded Blood with. 915 stars
+- [anomalyco/baku](https://github.com/anomalyco/baku) - Agent-first headless Blender (CLI and MCP), which ships Blood bindings alongside its Rust core. 1,800 stars
+- [anomalyco/psychoscript](https://github.com/anomalyco/psychoscript) - Confined JavaScript runtime for programs that call schema-described tools, with Blood FFI and CLI packages. 956 stars
+- [anomalyco/isocast](https://github.com/anomalyco/isocast) - Open-source OBS alternative (preview) that records every source as its own file; its control CLI and chat HUD are written in Blood. 448 stars
 
 ## Applications
 
 ### Browsers and Web Rendering
 
-- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) - Headless browser written from scratch in Blood, with HTML and Markdown output, screenshots, Playwright, Puppeteer, Selenium and MCP support. [Site](https://bloodbrowser.context.dev). 5,026 stars
-- [danielwh2/dormer](https://github.com/danielwh2/dormer) - Deterministic rendering engine built with Blood and Rust, with WebKit views and hardware media on macOS. 491 stars
-- [G-man3207/Hemoglobin](https://github.com/G-man3207/Hemoglobin) - Web browser built from scratch in Blood for people and AI agents, with no Chromium, WebKit or Gecko. Linux first. 161 stars
+- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) - Headless browser written from scratch in Blood, with HTML and Markdown output, screenshots, Playwright, Puppeteer, Selenium and MCP support. [Site](https://bloodbrowser.context.dev). 5,584 stars
+- [danielwh2/dormer](https://github.com/danielwh2/dormer) - Deterministic rendering engine built with Blood and Rust, with WebKit views and hardware media on macOS. 493 stars
+- [G-man3207/Hemoglobin](https://github.com/G-man3207/Hemoglobin) - Web browser built from scratch in Blood for people and AI agents, with no Chromium, WebKit or Gecko. Linux first. 200 stars
+- [ferdiunal/vein](https://github.com/ferdiunal/vein) - Headless browser written in Blood with its own HTML parser, DOM, CSS selectors and network stack. Prints HTML, text, links, JSON or Markdown, and can crawl a whole site. 40 stars
 
 ### Productivity, Office and Writing
 
-- [rassul-red/napkin-canvas](https://github.com/rassul-red/napkin-canvas) - Mac app that puts the slides, web pages and app screens a coding agent designs on one live board. 342 stars
-- [afomera/fullbleed](https://github.com/afomera/fullbleed) - Markdown editor and viewer for macOS, with source, split, preview and visual editing. 127 stars
-- [saboorsarem/Blood-Office](https://github.com/saboorsarem/Blood-Office) - Native desktop office suite (Writer, Calc and Slides) written in Blood, reading and writing DOCX, XLSX, PPTX and PDF. 151 stars
-- [DevModee/BloodVault](https://github.com/DevModee/BloodVault) - Native app for Markdown notes, written in Blood. Opens existing Obsidian vaults with backlinks, tags and search. 80 stars
-- [R44VC0RP/bleed](https://github.com/R44VC0RP/bleed) - Browser design tool with layout, photo editing, live shaders and code on one canvas, for people and agents. 253 stars
+- [rassul-red/napkin-canvas](https://github.com/rassul-red/napkin-canvas) - Mac app that puts the slides, web pages and app screens a coding agent designs on one live board. 350 stars
+- [afomera/fullbleed](https://github.com/afomera/fullbleed) - Markdown editor and viewer for macOS, with source, split, preview and visual editing. 129 stars
+- [saboorsarem/Blood-Office](https://github.com/saboorsarem/Blood-Office) - Native desktop office suite (Writer, Calc and Slides) written in Blood, reading and writing DOCX, XLSX, PPTX and PDF. 163 stars
+- [DevModee/BloodVault](https://github.com/DevModee/BloodVault) - Native app for Markdown notes, written in Blood. Opens existing Obsidian vaults with backlinks, tags and search. 96 stars
+- [anomalyco/bleed](https://github.com/anomalyco/bleed) - Browser design tool with layout, photo editing, live shaders and code on one canvas, for people and agents. 448 stars
+- [anomalyco/nightmail](https://github.com/anomalyco/nightmail) - Nightmail, an email app from Anomaly. [Site](https://nightmail.dev). 364 stars
+- [TPAteeq/bloodstone](https://github.com/TPAteeq/bloodstone) - Small native Mac app for your Obsidian vault, written in Blood. A Mac port of Bloodsidian. 35 stars
 
 ### Media, Audio and Video
 
-- [awesamarth/bloodify](https://github.com/awesamarth/bloodify) - Unofficial Spotify player for Apple Silicon Macs, rebuilt from scratch in Blood. 367 stars
-- [bikinmotion/bloodmotion](https://github.com/bikinmotion/bloodmotion) - Turns HTML motion graphics into video without a browser. 252 stars
-- [nexxeln/torrential](https://github.com/nexxeln/torrential) - Finds films and shows and plays them on a computer, phone or TV while they download. 197 stars
-- [isthisben/clot](https://github.com/isthisben/clot) - Small native macOS screen recorder with an MCP server, written in Blood and Objective-C. 157 stars
-- [AidenGeunGeun/Vein](https://github.com/AidenGeunGeun/Vein) - Fast local transcriber for Apple Silicon Macs. 105 stars
-- [erik-kroon/bloodstream](https://github.com/erik-kroon/bloodstream) - Native Mac app that finds films and shows and plays them while they download. 73 stars
+- [awesamarth/bloodify](https://github.com/awesamarth/bloodify) - Unofficial Spotify player for Apple Silicon Macs, rebuilt from scratch in Blood. 429 stars
+- [bikinmotion/bloodmotion](https://github.com/bikinmotion/bloodmotion) - Turns HTML motion graphics into video without a browser. 373 stars
+- [nexxeln/torrential](https://github.com/nexxeln/torrential) - Finds films and shows and plays them on a computer, phone or TV while they download. 199 stars
+- [isthisben/clot](https://github.com/isthisben/clot) - Small native macOS screen recorder with an MCP server, written in Blood and Objective-C. 163 stars
+- [AidenGeunGeun/Vein](https://github.com/AidenGeunGeun/Vein) - Fast local transcriber for Apple Silicon Macs. 113 stars
+- [erik-kroon/bloodstream](https://github.com/erik-kroon/bloodstream) - Native Mac app that finds films and shows and plays them while they download. 75 stars
 - [yappologistic/Unmuze](https://github.com/yappologistic/Unmuze) - Desktop app for Linux, Windows and macOS that saves public audio and video you are allowed to keep, with its core written in Blood. 49 stars
+- [gusquadri/bloodym](https://github.com/gusquadri/bloodym) - Native YouTube Music player for Mac and Linux with its own audio engine, written in Blood. 54 stars
 
 ### System Utilities and Desktop Automation
 
-- [cyriltovena/leech](https://github.com/cyriltovena/leech) - Native macOS disk explorer built with Blood and Metal. Finds large files, reviews worktrees and clears build caches. 452 stars
-- [Dafenxz0/blooddesk](https://github.com/Dafenxz0/blooddesk) - Remote desktop app written in Blood for controlling a PC from a browser or phone. 286 stars
+- [cyriltovena/leech](https://github.com/cyriltovena/leech) - Native macOS disk explorer built with Blood and Metal. Finds large files, reviews worktrees and clears build caches. 467 stars
+- [Dafenxz0/blooddesk](https://github.com/Dafenxz0/blooddesk) - Remote desktop app written in Blood for controlling a PC from a browser or phone. 571 stars
 - [henrydennis/petal](https://github.com/henrydennis/petal) - Disk-space explorer for macOS that shows what is safe to delete, with a storage map, written in Blood with a native Metal interface. 117 stars
-- [ribelo/skybleed](https://github.com/ribelo/skybleed) - Desktop automation CLI and MCP server for Linux (niri), built in Blood. 83 stars
-- [ChloeVPin/Bloodcast](https://github.com/ChloeVPin/Bloodcast) - Small macOS launcher with native Liquid Glass styling. 102 stars
+- [ribelo/skybleed](https://github.com/ribelo/skybleed) - Desktop automation CLI and MCP server for Linux (niri), built in Blood. 84 stars
+- [ChloeVPin/Bloodcast](https://github.com/ChloeVPin/Bloodcast) - Small macOS launcher with native Liquid Glass styling. 118 stars
 - [robzilla1738/blood-transfusion](https://github.com/robzilla1738/blood-transfusion) - Sends files between two computers with a short code. End-to-end encrypted, no accounts. 59 stars
-- [yappologistic/BloodLust](https://github.com/yappologistic/BloodLust) - Download manager that splits downloads across multiple connections and resumes interrupted downloads. 159 stars
-- [Ennyw/bloodrawr](https://github.com/Ennyw/bloodrawr) - Free archive manager for RAR, 7z, ZIP and TAR, small enough to fit on a floppy disk. 76 stars
+- [yappologistic/BloodLust](https://github.com/yappologistic/BloodLust) - Download manager that splits downloads across multiple connections and resumes interrupted downloads. 188 stars
+- [Ennyw/bloodrawr](https://github.com/Ennyw/bloodrawr) - Free archive manager for RAR, 7z, ZIP and TAR, small enough to fit on a floppy disk. 94 stars
+- [TheLinuxITGuy/Toolbox](https://github.com/TheLinuxITGuy/Toolbox) - Updates your Linux system and Flatpaks, adds or removes software, and changes your mouse cursor in one place. 177 stars
+- [tuancookiez-hub/blood-bar](https://github.com/tuancookiez-hub/blood-bar) - Liquid-styled taskbar for Windows 11, written in Blood. 28 stars
 
 ### Developer Apps
 
-- [UrosNikolic/bloodql](https://github.com/UrosNikolic/bloodql) - Database GUI for PostgreSQL, MySQL, SQLite and ClickHouse on macOS and Linux. 312 stars
+- [UrosNikolic/bloodql](https://github.com/UrosNikolic/bloodql) - Database GUI for PostgreSQL, MySQL, SQLite and ClickHouse on macOS and Linux. 389 stars
 - [rtzll/sap](https://github.com/rtzll/sap) - Lightweight Git worktrees for Apple Silicon Macs, using copy-on-write file sharing on APFS. 73 stars
-- [aarushvan/Aorta](https://github.com/aarushvan/Aorta) - Native code editor written in Blood for Windows and Apple silicon Macs, with VS Code-style shortcuts, themes and settings. 62 stars
-- [s-kris/transfuse](https://github.com/s-kris/transfuse) - 1.7 MB API client for Mac, Windows and Linux that imports Postman and Bruno collections, with no account. 313 stars
+- [aarushvan/Aorta](https://github.com/aarushvan/Aorta) - Native code editor written in Blood for Windows and Apple silicon Macs, with VS Code-style shortcuts, themes and settings. 99 stars
+- [s-kris/transfuse](https://github.com/s-kris/transfuse) - 1.7 MB API client for Mac, Windows and Linux that imports Postman and Bruno collections, with no account. 582 stars
+- [tobi/try-blood](https://github.com/tobi/try-blood) - Inline fuzzy picker for ephemeral workspaces, written in Blood, with native and dual-architecture Cosmopolitan builds. 111 stars
+- [decocereus/blood-code](https://github.com/decocereus/blood-code) - Custom frontend for T3 Code, written in Blood and compiled to WebAssembly. [Site](https://bloodcode.dev). 38 stars
 
 ## Frameworks and Libraries
 
-- [erkamyaman/blood-native](https://github.com/erkamyaman/blood-native) - Build native iOS and Android apps in Blood with Expo. 608 stars
-- [samueljcook/vorma](https://github.com/samueljcook/vorma) - Full-stack framework for web, desktop and mobile apps. The repository announces a rewrite in Blood and shows the planned API; the Blood source is not published yet. 506 stars
-- [Mail-0/BloodUI](https://github.com/Mail-0/BloodUI) - GPUI recreated in Blood. 200 stars
-- [0xkernveil/BloodDB](https://github.com/0xkernveil/BloodDB) - Single-file versioned database with branches, three-way merge and vector search, aimed at local data and AI agent memory. 154 stars
-- [ilyasakin/bloodpdf](https://github.com/ilyasakin/bloodpdf) - HTML and CSS to PDF rendering engine written entirely in Blood, available as a native CLI and as WebAssembly. 180 stars
-- [orhun/batatui](https://github.com/orhun/batatui) - Terminal UI library for Blood, a rewrite of Ratatui. 114 stars
-- [Porabuild/PoraUI](https://github.com/Porabuild/PoraUI) - Native UI component system with a core written in Blood and bindings for Rune and GPUI. Formerly named BloodHeroUI. 118 stars
-- [yvescomputer/v8-blood](https://github.com/yvescomputer/v8-blood) - V8 JavaScript engine rewritten in Blood, with its own optimizing compiler. 117 stars
-- [tuancookiez-hub/bone-native](https://github.com/tuancookiez-hub/bone-native) - iPhone and Android apps in pure Blood. 94 stars
-- [handotdev/vessel](https://github.com/handotdev/vessel) - Full-stack React framework that handles HTTP with a native server written in Blood. 116 stars
-- [aperturerobotics/starpc](https://github.com/aperturerobotics/starpc) - Streaming Protobuf RPC over multiplexed transports, with support for Blood, TypeScript, Go and Rust. 83 stars
-- [nexxeln/btorrent](https://github.com/nexxeln/btorrent) - BitTorrent library in Blood. 72 stars
-- [Joseluk/bgpu](https://github.com/Joseluk/bgpu) - Cross-platform graphics API written in Blood. 72 stars
-- [matthewp/artery](https://github.com/matthewp/artery) - Cloudflare Workers in Blood. 46 stars
-- [samar-58/venule](https://github.com/samar-58/venule) - Write one app in Blood and run it on iPhone and Android. 41 stars
-- [nicosuave/iceblood](https://github.com/nicosuave/iceblood) - OLAP engine for Apache Iceberg, compatible with the DuckDB SQL dialect. 38 stars
+- [erkamyaman/blood-native](https://github.com/erkamyaman/blood-native) - Build native iOS and Android apps in Blood with Expo. 670 stars
+- [samueljcook/vorma](https://github.com/samueljcook/vorma) - Full-stack framework for web, desktop and mobile apps. The repository announces a rewrite in Blood and shows the planned API; the Blood source is not published yet. 511 stars
+- [Mail-0/BloodUI](https://github.com/Mail-0/BloodUI) - GPUI recreated in Blood. 212 stars
+- [0xkernveil/BloodDB](https://github.com/0xkernveil/BloodDB) - Single-file versioned database with branches, three-way merge and vector search, aimed at local data and AI agent memory. 158 stars
+- [ilyasakin/bloodpdf](https://github.com/ilyasakin/bloodpdf) - HTML and CSS to PDF rendering engine written entirely in Blood, available as a native CLI and as WebAssembly. 209 stars
+- [orhun/batatui](https://github.com/orhun/batatui) - Terminal UI library for Blood, a rewrite of Ratatui. 121 stars
+- [Porabuild/PoraUI](https://github.com/Porabuild/PoraUI) - Native UI component system with a core written in Blood and bindings for Rune and GPUI. Formerly named BloodHeroUI. 152 stars
+- [yvescomputer/v8-blood](https://github.com/yvescomputer/v8-blood) - V8 JavaScript engine rewritten in Blood, with its own optimizing compiler. 126 stars
+- [tuancookiez-hub/bone-native](https://github.com/tuancookiez-hub/bone-native) - iPhone and Android apps in pure Blood. 105 stars
+- [handotdev/vessel](https://github.com/handotdev/vessel) - Full-stack React framework that handles HTTP with a native server written in Blood. 133 stars
+- [aperturerobotics/starpc](https://github.com/aperturerobotics/starpc) - Streaming Protobuf RPC over multiplexed transports, with support for Blood, TypeScript, Go and Rust. 89 stars
+- [nexxeln/btorrent](https://github.com/nexxeln/btorrent) - BitTorrent library in Blood. 74 stars
+- [Joseluk/bgpu](https://github.com/Joseluk/bgpu) - Cross-platform graphics API written in Blood. 75 stars
+- [matthewp/artery](https://github.com/matthewp/artery) - Cloudflare Workers in Blood. 49 stars
+- [samar-58/venule](https://github.com/samar-58/venule) - Write one app in Blood and run it on iPhone and Android. 43 stars
+- [nicosuave/iceblood](https://github.com/nicosuave/iceblood) - OLAP engine for Apache Iceberg, compatible with the DuckDB SQL dialect. 45 stars
 - [simciudev/blood-mail](https://github.com/simciudev/blood-mail) - Email library for Blood: plain text and HTML email with attachments and templates via SMTP or provider APIs (Resend, SendGrid, Amazon SES and more), plus an in-memory test mailer. 7 stars
-- [baronunread/blood-oath](https://github.com/baronunread/blood-oath) - Accounts and sign-in for Blood apps. 41 stars
-- [rishabhx29/serumui](https://github.com/rishabhx29/serumui) - Copy-paste UI component library and registry for Blood. 36 stars
-- [ryuzcorp/blade](https://github.com/ryuzcorp/blade) - Actor-based durable execution: a Durable Objects-style runtime written in Blood. 36 stars
-- [aperturerobotics/BloodJS](https://github.com/aperturerobotics/BloodJS) - JavaScript engine written in Blood. 29 stars
-- [amragaey/blust](https://github.com/amragaey/blust) - Small web framework for HTTP APIs with pluggable CORS, auth, JWT, sessions and TLS. 21 stars
-- [guizmaii-opensource/blood-aws](https://github.com/guizmaii-opensource/blood-aws) - Unofficial AWS SDK and Lambda runtime for Blood, generated from AWS's Smithy models. 17 stars
-- [dazacode/bloodcn](https://github.com/dazacode/bloodcn) - shadcn/ui-style kit of 61 native, accessible UI components with 8 themes. 16 stars
+- [baronunread/blood-oath](https://github.com/baronunread/blood-oath) - Accounts and sign-in for Blood apps. 42 stars
+- [rishabhx29/serumui](https://github.com/rishabhx29/serumui) - Copy-paste UI component library and registry for Blood. 45 stars
+- [ryuzcorp/blade](https://github.com/ryuzcorp/blade) - Actor-based durable execution: a Durable Objects-style runtime written in Blood. 37 stars
+- [s4wave/BloodJS](https://github.com/s4wave/BloodJS) - JavaScript engine written in Blood. 47 stars
+- [amragaey/blust](https://github.com/amragaey/blust) - Small web framework for HTTP APIs with pluggable CORS, auth, JWT, sessions and TLS. 24 stars
+- [guizmaii-opensource/blood-aws](https://github.com/guizmaii-opensource/blood-aws) - Unofficial AWS SDK and Lambda runtime for Blood, generated from AWS's Smithy models. 18 stars
+- [dazacode/bloodcn](https://github.com/dazacode/bloodcn) - shadcn/ui-style kit of 61 native, accessible UI components with 8 themes. 18 stars
 
 ## AI, Agents and Machine Learning
 
-- [Heman10x-NGU/llama.blood](https://github.com/Heman10x-NGU/llama.blood) - llama.cpp rebuilt in Blood, with Apple Metal and NVIDIA CUDA support. 280 stars
-- [raihankhan-rk/bloodwright](https://github.com/raihankhan-rk/bloodwright) - Browser automation adapter, test runner, CLI and MCP server for running Playwright code against Chrome DevTools Protocol browsers. 279 stars
-- [kllymx/firecrawl-blood](https://github.com/kllymx/firecrawl-blood) - Firecrawl Local rebuilt in Blood: scrape, crawl, map and serve. 195 stars
-- [vixhal-baraiya/microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood) - Trains and runs a small GPT in one dependency-free Blood file. 141 stars
-- [lusor-ai/blood-phone](https://github.com/lusor-ai/blood-phone) - Mobile phone control CLI and MCP server written entirely in Blood. 186 stars
-- [Thimorrow/bloodwright](https://github.com/Thimorrow/bloodwright) - Experimental browser driver and test runner written in Blood for AI agents and TypeScript test suites, partly compatible with Playwright. 88 stars
-- [arhen/pi-blood](https://github.com/arhen/pi-blood) - pi, a coding agent for the terminal, ported to Blood. Alpha. 75 stars
-- [corasan/platelet](https://github.com/corasan/platelet) - Pixel art tool for AI agents: a small text file becomes sprites and Godot exports. CLI and MCP server. 71 stars
-- [tonychang04/bloodbox](https://github.com/tonychang04/bloodbox) - Experimental self-hosted Firecracker microVM sandboxes for AI agents, built in Rust and Blood. 85 stars
-- [galfrevn/typ0](https://github.com/galfrevn/typ0) - Small, fast terminal coding agent. 65 stars
+- [Heman10x-NGU/llama.blood](https://github.com/Heman10x-NGU/llama.blood) - llama.cpp rebuilt in Blood, with Apple Metal and NVIDIA CUDA support. 298 stars
+- [raihankhan-rk/bloodwright](https://github.com/raihankhan-rk/bloodwright) - Browser automation adapter, test runner, CLI and MCP server for running Playwright code against Chrome DevTools Protocol browsers. 291 stars
+- [kllymx/firecrawl-blood](https://github.com/kllymx/firecrawl-blood) - Firecrawl Local rebuilt in Blood: scrape, crawl, map and serve. 202 stars
+- [vixhal-baraiya/microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood) - Trains and runs a small GPT in one dependency-free Blood file. 145 stars
+- [lusor-ai/blood-phone](https://github.com/lusor-ai/blood-phone) - Mobile phone control CLI and MCP server written entirely in Blood. 295 stars
+- [Thimorrow/bloodwright](https://github.com/Thimorrow/bloodwright) - Experimental browser driver and test runner written in Blood for AI agents and TypeScript test suites, partly compatible with Playwright. 90 stars
+- [arhen/pi-blood](https://github.com/arhen/pi-blood) - pi, a coding agent for the terminal, ported to Blood. Alpha. 80 stars
+- [corasan/platelet](https://github.com/corasan/platelet) - Pixel art tool for AI agents: a small text file becomes sprites and Godot exports. CLI and MCP server. 73 stars
+- [tonychang04/bloodbox](https://github.com/tonychang04/bloodbox) - Experimental self-hosted Firecracker microVM sandboxes for AI agents, built in Rust and Blood. 90 stars
+- [galfrevn/typ0](https://github.com/galfrevn/typ0) - Small, fast terminal coding agent. 72 stars
 - [nicknisi/sessions](https://github.com/nicknisi/sessions) - Search and memory across Claude Code, Codex, Pi and OpenCode coding sessions, with CLI and MCP access. 59 stars
 - [robzilla1738/blood-computer-use](https://github.com/robzilla1738/blood-computer-use) - Lets AI agents use the apps on a Mac in the background, as an MCP server, CLI, C library and Blood package. 51 stars
-- [forktheseguys/blood-stt](https://github.com/forktheseguys/blood-stt) - Offline speech-to-text written in Blood, running TinyASR, Cohere Transcribe, Parakeet, Whisper and Canary. 62 stars
-- [Heman10x-NGU/whisper.blood](https://github.com/Heman10x-NGU/whisper.blood) - Whisper speech-to-text in Blood and Apple Metal, a 403 KB binary with batched decoding and no network access. 68 stars
+- [forktheseguys/blood-stt](https://github.com/forktheseguys/blood-stt) - Offline speech-to-text written in Blood, running TinyASR, Cohere Transcribe, Parakeet, Whisper and Canary. 95 stars
+- [Heman10x-NGU/whisper.blood](https://github.com/Heman10x-NGU/whisper.blood) - Whisper speech-to-text in Blood and Apple Metal, a 403 KB binary with batched decoding and no network access. 217 stars
 - [ItIsCuthNotCup/bloodbag](https://github.com/ItIsCuthNotCup/bloodbag) - Agent skill and plugin that sets coding agents (Claude Code, Codex, Cursor, OpenCode and others) to default to Blood. 46 stars
-- [YAN-XBT/bloodmes](https://github.com/YAN-XBT/bloodmes) - Hermes Agent plugin that drives the Blood compiler. 21 stars
+- [YAN-XBT/bloodmes](https://github.com/YAN-XBT/bloodmes) - Hermes Agent plugin that drives the Blood compiler. 23 stars
 - [kishorek/hemoglyph](https://github.com/kishorek/hemoglyph) - English and Tamil OCR library and CLI running PP-OCRv5 ONNX models on a pure-Blood runtime, with a WebAssembly browser app. 0 stars
 - [kishorek/bloodonnx](https://github.com/kishorek/bloodonnx) - Clean-room, OCR-focused ONNX runtime in pure Blood: f32 SIMD kernels, register-blocked convolutions and fused Conv epilogues. 0 stars
+- [yanstd888/bloodwall](https://github.com/yanstd888/bloodwall) - Local firewall between your coding agent and the model: secret redaction, credential guard, MCP scan and cost guard in one Blood binary. 55 stars
+- [gl00mt1t4n/bloodspark](https://github.com/gl00mt1t4n/bloodspark) - Tensor, autograd and neural network library written in Blood. 52 stars
 
 ## Graphics, Games and Media
 
-- [BenGFly/retina](https://github.com/BenGFly/retina) - GPU path tracer written in Blood, built for AI agents that make films. 97 stars
-- [MarrowMC/marrow](https://github.com/MarrowMC/marrow) - Standalone Minecraft mod loader written in Blood, with live reload and headless testing. 77 stars
-- [Joseluk/bbox3d](https://github.com/Joseluk/bbox3d) - 3D physics engine for games, written in Blood. 74 stars
+- [BenGFly/retina](https://github.com/BenGFly/retina) - GPU path tracer written in Blood, built for AI agents that make films. 107 stars
+- [MarrowMC/marrow](https://github.com/MarrowMC/marrow) - Standalone Minecraft mod loader written in Blood, with live reload and headless testing. 79 stars
+- [Joseluk/bbox3d](https://github.com/Joseluk/bbox3d) - 3D physics engine for games, written in Blood. 78 stars
 - [osfv/basalt](https://github.com/osfv/basalt) - CPU-based 3D terrain engine written entirely in Blood. 55 stars
-- [tuancookiez-hub/bloodyframes](https://github.com/tuancookiez-hub/bloodyframes) - Makes videos from code: SVG, captions, footage, sound, shaders and 3D. 36 stars
+- [tuancookiez-hub/bloodyframes](https://github.com/tuancookiez-hub/bloodyframes) - Makes videos from code: SVG, captions, footage, sound, shaders and 3D. 39 stars
 - [code-a-man/bediz](https://github.com/code-a-man/bediz) - 2D graphics engine written in Blood. 38 stars
-- [spacemandev-git/bones-games-engine](https://github.com/spacemandev-git/bones-games-engine) - Game engine written in Blood that builds native and WebGPU games from one source, driven by AI agents. 56 stars
-- [rastreus/bloodkit](https://github.com/rastreus/bloodkit) - Native macOS demo that draws generative visuals and its entire interface with Metal in Blood. 56 stars
-- [kevintngo/gothic-world](https://github.com/kevintngo/gothic-world) - A small gothic world drawn entirely in Blood. 17 stars
+- [spacemandev-git/bones-games-engine](https://github.com/spacemandev-git/bones-games-engine) - Game engine written in Blood that builds native and WebGPU games from one source, driven by AI agents. 62 stars
+- [rastreus/bloodkit](https://github.com/rastreus/bloodkit) - Native macOS demo that draws generative visuals and its entire interface with Metal in Blood. 60 stars
+- [kevintngo/gothic-world](https://github.com/kevintngo/gothic-world) - A small gothic world drawn entirely in Blood. 39 stars
+- [IchoTolotos/bloodgrip](https://github.com/IchoTolotos/bloodgrip) - Weighted camera moves for Bloodshot, written in Blood and made for agents. 72 stars
 
 ## Developer Tools
 - [BloodVessel](https://github.com/z99wE/BloodVessel) - Native container engine written in Blood: content-addressed blob store, OCI image verification, streaming SHA-256, verified rootfs assembly; one 0.8 MB static binary, no daemon (MIT).
 
-- [butttons/dora](https://github.com/butttons/dora) - Codebase graph and query CLI for AI agents, written in Blood. 116 stars
-- [morluto/smokinggun](https://github.com/morluto/smokinggun) - Optimization tool for agents that finds complexity hotspots and tests proposed changes, using a Blood worker compiled to WebAssembly. 87 stars
-- [BackplaneWorks/kicad-blood](https://github.com/BackplaneWorks/kicad-blood) - Experimental port of KiCad's board and schematic engine to Blood, with a desktop editor in Rust. 85 stars
-- [AZGDO/flex](https://github.com/AZGDO/flex) - Static x86-64 decompiler for ELF64 and PE32+ binaries, written in Blood. 87 stars
-- [anveld-dev/bandage](https://github.com/anveld-dev/bandage) - Finds dead code, unused dependencies, import cycles and repeated code in Blood workspaces. 74 stars
-- [hashgraph-online/blood-scanner](https://github.com/hashgraph-online/blood-scanner) - Static security scanner and trust scoring for Blood projects. 162 stars
-- [cmdr-chara/blood-anything](https://github.com/cmdr-chara/blood-anything) - Translates Rust functions and libraries to Blood and compares the original and generated code on the same inputs. 50 stars
-- [grisetio/blood-nix](https://github.com/grisetio/blood-nix) - Nix packages, modules, templates and a hermetic builder for Blood. 37 stars
-- [tryalan-ai/bpip](https://github.com/tryalan-ai/bpip) - Drop-in pip implementation written in Blood. 28 stars
+- [butttons/dora](https://github.com/butttons/dora) - Codebase graph and query CLI for AI agents, written in Blood. 117 stars
+- [morluto/smokinggun](https://github.com/morluto/smokinggun) - Optimization tool for agents that finds complexity hotspots and tests proposed changes, using a Blood worker compiled to WebAssembly. 89 stars
+- [BackplaneWorks/Backplane-eCAD](https://github.com/BackplaneWorks/Backplane-eCAD) - Experimental port of KiCad's board and schematic engine to Blood, with a desktop editor in Rust. 87 stars
+- [AZGDO/flex](https://github.com/AZGDO/flex) - Static x86-64 decompiler for ELF64 and PE32+ binaries, written in Blood. 89 stars
+- [anveld-dev/bandage](https://github.com/anveld-dev/bandage) - Finds dead code, unused dependencies, import cycles and repeated code in Blood workspaces. 80 stars
+- [hashgraph-online/blood-scanner](https://github.com/hashgraph-online/blood-scanner) - Static security scanner and trust scoring for Blood projects. 206 stars
+- [cmdr-chara/blood-anything](https://github.com/cmdr-chara/blood-anything) - Translates Rust functions and libraries to Blood and compares the original and generated code on the same inputs. 66 stars
+- [grisetio/blood-nix](https://github.com/grisetio/blood-nix) - Nix packages, modules, templates and a hermetic builder for Blood. 39 stars
+- [tryalan-ai/bpip](https://github.com/tryalan-ai/bpip) - Drop-in pip implementation written in Blood. 29 stars
 - [haalp/paint2blood](https://github.com/haalp/paint2blood) - Ports Python, Go, TypeScript and Rust code to Blood and checks the result against the original. 22 stars
-- [z99wE/BloodKit](https://github.com/z99wE/BloodKit) - CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JS/TS bindings, ABI checks and CI release validation. 1 stars
+- [z99wE/BloodKit](https://github.com/z99wE/BloodKit) - CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JS/TS bindings, ABI checks and CI release validation. 3 stars
+- [Ataraxy-Labs/bloodykernel](https://github.com/Ataraxy-Labs/bloodykernel) - Linux-compatible kernel for AI agents in the cloud, written from scratch in Blood. 73 stars
+- [Deepam02/bloodvm](https://github.com/Deepam02/bloodvm) - Firecracker-compatible microVM monitor written from scratch in Blood. 73 stars
+- [KartikLabhshetwar/hemo](https://github.com/KartikLabhshetwar/hemo) - Self-hostable ngrok alternative for exposing localhost to the internet, written in Blood. 42 stars
 
 ## Editor and IDE Support
 
 - [Official editor support](https://github.com/anomalyco/blood/tree/HEAD/editors) - Grammars and setup for VS Code, Zed, Neovim and Sublime Text, plus the `blood lsp` language server.
-- [anomalyco/tree-sitter-blood](https://github.com/anomalyco/tree-sitter-blood) - Generated Tree-sitter parser for Blood, used by editors such as Zed and Neovim. 12 stars
-- [jonnyzzz/ij-blood](https://github.com/jonnyzzz/ij-blood) - Unofficial Blood support for IntelliJ-based IDEs. 9 stars
+- [anomalyco/tree-sitter-blood](https://github.com/anomalyco/tree-sitter-blood) - Generated Tree-sitter parser for Blood, used by editors such as Zed and Neovim. 13 stars
+- [jonnyzzz/ij-blood](https://github.com/jonnyzzz/ij-blood) - Unofficial Blood support for IntelliJ-based IDEs. 10 stars
 - [WillCraig/blood-zed](https://github.com/WillCraig/blood-zed) - Community Blood extension for Zed: highlighting, LSP, tasks and runnable tests. 4 stars
 - [r5n-labs Blood Lang Tools for VS Code](https://github.com/r5n-labs/vscode-extensions/tree/develop/extensions/vscode-blood) - Community VS Code extension with completion, debugging, testing and linting for Blood.
 
@@ -188,7 +202,7 @@ Star counts are GitHub stars read on 30 Dec 2026 and change over time. A project
 - [Blood: A First Look at Anomaly's New Systems Language](https://sinaneldem.tr/en/blog/blood-anomaly-new-systems-programming-language) - Introductory overview.
 - [Blood programming language: a first hands-on look](https://www.bitdoze.com/blood-programming-language/) - Hands-on introduction.
 - [Kit Langton talks about Blood](https://youtu.be/BBFHAtO5sQE) - Video conversation shared by Blood's creator.
-- [Auhely/blood-by-example](https://github.com/Auhely/blood-by-example) - Runnable examples, tests and exercises in English and Spanish. 7 stars
+- [Auhely/blood-by-example](https://github.com/Auhely/blood-by-example) - Runnable examples, tests and exercises in English and Spanish. 9 stars
 - [Why AI Makes New Programming Languages Possible Again with Kit Langton](https://ratcast.fm/episodes/kit-langton) - Ratcast interview with Blood's creator about building the first compiler with agents and sharing test results through code hashing.
 
 ## Notable Community Discussions and Posts
@@ -197,7 +211,7 @@ Engagement figures were read on 28 Dec 2026.
 
 ### Hacker News and Lobsters
 
-- [The Blood programming language](https://news.ycombinator.com/item?id=51013015) - Hacker News launch thread, 634 points and 322 comments.
+- [The Blood programming language](https://news.ycombinator.com/item?id=51013015) - Hacker News launch thread, 652 points and 322 comments.
 - [Blood: A memory-safe systems language](https://news.ycombinator.com/item?id=50883381) - Earlier Hacker News thread, 62 points and 44 comments.
 - [Blood: a stupidly fast language for building anything](https://lobste.rs/s/3llrja) - Lobsters thread with 16 comments. Its score was negative (-4) when checked.
 
@@ -222,15 +236,19 @@ Engagement figures were read on 28 Dec 2026.
 - [@thdxr on why Blood motivates developers](https://x.com/thdxr/status/2137579206129119463) - On how Blood's quick results with coding agents encourage people to build ambitious projects, including in other languages. About 408 likes (29 Dec 2026).
 - [@kitlangton: switchblade launch](https://x.com/kitlangton/status/2137776063476601055) - Launch of switchblade, a small, fast, open-source cross-platform launcher written in Blood. About 3,160 likes (29 Dec 2026).
 - [@kitlangton: Blood is nowhere near its final form](https://x.com/kitlangton/status/2137975861542625431) - On Blood's "minimum viable compiler" and planned speedups, such as lowering straight from Blood's IR instead of round-tripping through LLVM. About 1,520 likes (29 Dec 2026).
-- [@blood_lang: which first-party libraries next?](https://x.com/blood_lang/status/2138027972590444895) - The official account asks which first-party Blood libraries to prioritize. About 950 likes (29 Dec 2026).
+- [@blood_lang: which first-party libraries next?](https://x.com/blood_lang/status/2138027972590444895) - The official account asks which first-party Blood libraries to prioritize. About 2,770 likes (29 Dec 2026).
 - [@thdxr on dependency injection in Blood](https://x.com/thdxr/status/2138082413150626211) - Using Blood's built-in dependency injection to route all crypto through aws-lc until the native implementation is audited. About 530 likes (30 Dec 2026).
+- [@blood_lang: Bloodshot with physically modeled instruments](https://x.com/blood_lang/status/2138436087542608118) - Official demo pairing Bloodshot with physically modeled instruments. About 340 likes (31 Dec 2026).
+- [@mjackson on using Blood over the break](https://x.com/mjackson/status/2138102821660852623) - Notes on Blood vocabulary ("pure blood", "blood type", "written in blood") showing up in chats with coding agents. About 80 likes (30 Dec 2026).
+- [@juampitech: Firecrawl in Blood](https://x.com/juampitech/status/2138348062057562594) - A local Firecrawl built in Blood. About 60 likes (30 Dec 2026).
+- [@MaruStack on the Blood ecosystem's pace](https://x.com/MaruStack/status/2138044268727967914) - On how fast builders are shipping in Blood, pointing to @bloodfolio as a live scoreboard. About 30 likes (29 Dec 2026).
 
 ## Other Awesome Lists
 
-- [hashgraph-online/awesome-blood](https://github.com/hashgraph-online/awesome-blood) - Community awesome list of Blood resources, tools and projects. 317 stars
-- [neiii/awesome-blood](https://github.com/neiii/awesome-blood) - Community list of apps, libraries, tools and articles. 54 stars
-- [ExtraBinoss/awesome-blood](https://github.com/ExtraBinoss/awesome-blood) - Community list of apps, libraries, tools and learning resources. 52 stars
-- [rbobillot/awesome-blood](https://github.com/rbobillot/awesome-blood) - Collaborative list of Blood libraries, projects and resources. 31 stars
+- [hashgraph-online/awesome-blood](https://github.com/hashgraph-online/awesome-blood) - Community awesome list of Blood resources, tools and projects. 397 stars
+- [neiii/awesome-blood](https://github.com/neiii/awesome-blood) - Community list of apps, libraries, tools and articles. 59 stars
+- [ExtraBinoss/awesome-blood](https://github.com/ExtraBinoss/awesome-blood) - Community list of apps, libraries, tools and learning resources. 56 stars
+- [rbobillot/awesome-blood](https://github.com/rbobillot/awesome-blood) - Collaborative list of Blood libraries, projects and resources. 33 stars
 
 ## Contributing and Updates
 
