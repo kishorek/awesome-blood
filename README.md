@@ -129,6 +129,7 @@ Star counts are GitHub stars read on 31 Dec 2026 and change over time. A project
 - [amragaey/blust](https://github.com/amragaey/blust) - Small web framework for HTTP APIs with pluggable CORS, auth, JWT, sessions and TLS. 24 stars
 - [guizmaii-opensource/blood-aws](https://github.com/guizmaii-opensource/blood-aws) - Unofficial AWS SDK and Lambda runtime for Blood, generated from AWS's Smithy models. 18 stars
 - [dazacode/bloodcn](https://github.com/dazacode/bloodcn) - shadcn/ui-style kit of 61 native, accessible UI components with 8 themes. 18 stars
+- [culpritsql/blood-mssql](https://github.com/culpritsql/blood-mssql) - SQL Server driver written in Blood with streaming queries, transactions and bulk copy over TDS 8.0. 0 stars
 
 ## AI, Agents and Machine Learning
 
