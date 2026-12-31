@@ -102,6 +102,8 @@ Star counts are GitHub stars read on 31 Dec 2026 and change over time. A project
 - [s-kris/transfuse](https://github.com/s-kris/transfuse) - 1.7 MB API client for Mac, Windows and Linux that imports Postman and Bruno collections, with no account. 582 stars
 - [tobi/try-blood](https://github.com/tobi/try-blood) - Inline fuzzy picker for ephemeral workspaces, written in Blood, with native and dual-architecture Cosmopolitan builds. 111 stars
 - [decocereus/blood-code](https://github.com/decocereus/blood-code) - Custom frontend for T3 Code, written in Blood and compiled to WebAssembly. [Site](https://bloodcode.dev). 38 stars
+- [ogentoai/bloodstat](https://github.com/ogentoai/bloodstat) - Product analytics server for PostHog's own SDKs, with funnels, session replays, feature flags, surveys and error tracking. 109 stars
+- [ogentoai/bloodseo](https://github.com/ogentoai/bloodseo) - OpenSEO rebuilt in Blood: keyword research, rank tracking, backlinks and site audits, in the browser and as an MCP server. Data from treg.to is paid.
 
 ## Frameworks and Libraries
 
