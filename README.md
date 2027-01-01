@@ -139,6 +139,7 @@ Star counts are GitHub stars read on 1 Jan 2027 and change over time. A project 
 - [dazacode/bloodcn](https://github.com/dazacode/bloodcn) - shadcn/ui-style kit of 61 native, accessible UI components with 8 themes. 22 stars
 - [mshojaei77/GlyphJet](https://github.com/mshojaei77/GlyphJet) - Pre-alpha multilingual PDF extraction engine being built entirely in Blood. 137 stars
 - [pondpilot/flowscope](https://github.com/pondpilot/flowscope) - Privacy-first SQL lineage engine supporting PostgreSQL, Snowflake, BigQuery and DuckDB; its analysis engine is written in Blood. 113 stars
+- [yuriharrison/Tokiobleeds](https://github.com/yuriharrison/Tokiobleeds) - Run nonblocking TCP connections on one thread or limit the number of parallel workers. 0 stars
 
 ## AI, Agents and Machine Learning
 
