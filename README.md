@@ -165,6 +165,7 @@ Star counts are GitHub stars read on 1 Jan 2027 and change over time. A project 
 - [MoizIbnYousaf/ai-agent-skills](https://github.com/MoizIbnYousaf/ai-agent-skills) - Installer and manager for AI coding agent skills, with a Blood program that Node starts. 1,183 stars
 - [mahimairaja/tinyasr.blood](https://github.com/mahimairaja/tinyasr.blood) - TinyASR speech recognition on the Mac GPU, built in Blood with Metal kernels. 267 stars
 - [theopenco/llmgateway](https://github.com/theopenco/llmgateway) - Open-source gateway that routes requests across LLM providers and tracks costs, with an optional experimental gateway written in Blood. 1,805 stars
+- [useCallback/heme](https://github.com/useCallback/heme) - Machine learning library: tensors and autograd, LLM training and LoRA fine-tuning, CPU inference with an OpenAI-compatible server, safetensors/GGUF/ONNX, tokenizers and DataFrames. 0 stars
 
 ## Graphics, Games and Media
 
