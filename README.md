@@ -180,6 +180,7 @@ Star counts are GitHub stars read on 1 Jan 2027 and change over time. A project 
 - [IchoTolotos/bloodgrip](https://github.com/IchoTolotos/bloodgrip) - Weighted camera moves for Bloodshot, written in Blood and made for agents. 81 stars
 - [Sstobo/bloodlathe](https://github.com/Sstobo/bloodlathe) - Early tools written in Blood that let coding agents turn a picture into animated 3D game characters and creatures. 285 stars
 - [TheOrcDev/orc-blood](https://github.com/TheOrcDev/orc-blood) - Early open-source 3D game engine for coding agents, written in Blood. 79 stars
+- [Archee-Studio/cadaver](https://github.com/Archee-Studio/cadaver) - Headless CAD CLI for agents that reads, edits, converts and renders DWG and DXF files. Written in Blood. 3 stars
 
 ## Developer Tools
 
