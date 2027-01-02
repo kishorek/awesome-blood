@@ -160,6 +160,7 @@ Star counts are GitHub stars read on 2 Jan 2027 and change over time. A project 
 - [davidfowl/wirelab](https://github.com/davidfowl/wirelab) - HTTP server and client focused on security and performance. 194 stars
 - [Maraco91/BloodSocket](https://github.com/Maraco91/BloodSocket) - Pusher-compatible WebSocket server for Laravel and other backends, written in Blood and C. 80 stars
 - [IchoTolotos/capillary](https://github.com/IchoTolotos/capillary) - Fast geocoder. 67 stars
+- [culpritsql/blood-mssql](https://github.com/culpritsql/blood-mssql) - SQL Server driver written in Blood with streaming queries, transactions and bulk copy over TDS 8.0. 8 stars
 
 ## AI, Agents and Machine Learning
 
