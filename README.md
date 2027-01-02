@@ -64,6 +64,7 @@ Star counts are GitHub stars read on 2 Jan 2027 and change over time. A project 
 - [danielwh2/dormer](https://github.com/danielwh2/dormer) - Deterministic rendering engine built with Blood and Rust, with WebKit views and hardware media on macOS. 496 stars
 - [G-man3207/Hemoglobin](https://github.com/G-man3207/Hemoglobin) - Web browser built from scratch in Blood for people and AI agents, with no Chromium, WebKit or Gecko. Linux first. 266 stars
 - [ferdiunal/vein](https://github.com/ferdiunal/vein) - Headless browser written in Blood with its own HTML parser, DOM, CSS selectors and network stack. Prints HTML, text, links, JSON or Markdown, and can crawl a whole site. 40 stars
+- [0motionguy/coldblood](https://github.com/0motionguy/coldblood) - Turns web pages, PDFs and Office files into Markdown and crawls websites; its engines are Blood, built to WebAssembly.
 
 ### Productivity, Office and Writing
 
